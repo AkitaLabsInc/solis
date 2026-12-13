@@ -119,25 +119,8 @@ img { display: block; max-width: 100%; height: auto; }
   padding-block: clamp(2.7rem, 5.4vw, 5.5rem) clamp(2rem, 4.5vw, 4rem);
 }
 .hero-copy { padding-block: .5rem; }
-.eyebrow {
-  color: var(--green);
-  font-size: .72rem;
-  font-weight: 800;
-  line-height: 1.4;
-  letter-spacing: .115em;
-  text-transform: uppercase;
-}
-.status-dot {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  margin-right: 5px;
-  background: #537b4c;
-  border-radius: 50%;
-  vertical-align: 1px;
-}
 .hero h1 {
-  margin-block: .9rem 1.25rem;
+  margin-bottom: 1.25rem;
   font-size: clamp(3.15rem, 6vw, 5.85rem);
   line-height: 1;
   letter-spacing: -.073em;
@@ -178,7 +161,6 @@ img { display: block; max-width: 100%; height: auto; }
   margin-bottom: clamp(1.9rem, 4vw, 3.2rem);
 }
 .section-intro h2, .deployment h2 {
-  margin-top: .58rem;
   font-size: clamp(2.55rem, 5.2vw, 4.65rem);
 }
 .section-intro > p {
@@ -239,7 +221,6 @@ img { display: block; max-width: 100%; height: auto; }
 
 .gallery { background: var(--dark); color: var(--page); }
 .gallery a:focus-visible { outline-color: var(--lime); }
-.gallery .eyebrow { color: var(--lime); }
 .gallery .section-intro > p { color: var(--on-dark); }
 .gallery-grid {
   display: grid;
@@ -337,7 +318,7 @@ img { display: block; max-width: 100%; height: auto; }
 .footer-links a:hover { color: var(--ink); }
 
 .guide-hero { padding-block: clamp(2.65rem, 5vw, 5.2rem); border-bottom: 1px solid var(--line); }
-.guide-header h1 { max-width: 55rem; margin-block: .65rem 1rem; font-size: clamp(3.15rem, 6.6vw, 6rem); line-height: 1; }
+.guide-header h1 { max-width: 55rem; margin-bottom: 1rem; font-size: clamp(3.15rem, 6.6vw, 6rem); line-height: 1; }
 .guide-header > p:last-child { max-width: 42rem; color: var(--muted); font-size: 1.15rem; }
 .guide-grid {
   display: grid;
@@ -347,7 +328,7 @@ img { display: block; max-width: 100%; height: auto; }
   padding-block: clamp(2.6rem, 5vw, 5rem);
 }
 .guide-nav { position: sticky; top: 1.5rem; }
-.guide-nav ul { margin-block: .75rem 0; padding: 0; list-style: none; }
+.guide-nav ul { margin: 0; padding: 0; list-style: none; }
 .guide-nav li { border-bottom: 1px solid var(--line); }
 .guide-nav a { display: block; padding: .65rem .1rem; text-decoration: none; font-weight: 750; }
 .guide-nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
