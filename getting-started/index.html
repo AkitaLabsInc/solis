@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Getting Started with Solis | ESP32 Hydroponics Setup</title>
-  <meta name="description" content="Set up a Solis hydroponics controller, choose Basic or Advanced mode, apply a crop recipe, and connect multiple ESP32 units to one fleet dashboard.">
-  <meta name="keywords" content="Solis setup, ESP32 hydroponics, hydroponics controller setup, crop recipes, grow schedules, fleet dashboard">
+  <title>Getting Started with Solis | Hydroponics Controller Setup</title>
+  <meta name="description" content="Set up a Solis hydroponics controller, choose Basic or Advanced mode, apply a crop recipe, and connect multiple units to one fleet dashboard.">
+  <meta name="keywords" content="Solis setup, hydroponics controller setup, crop recipes, grow schedules, fleet dashboard">
   <meta name="author" content="Akita Labs Inc.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f7f8f2">
@@ -17,17 +17,17 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_CA">
   <meta property="og:site_name" content="Solis by Akita Labs Inc.">
-  <meta property="og:title" content="Getting Started with Solis | ESP32 Hydroponics Setup">
+  <meta property="og:title" content="Getting Started with Solis | Hydroponics Controller Setup">
   <meta property="og:description" content="Choose your Solis controller, configure the first unit, apply a crop recipe and expand to a hydroponic fleet.">
   <meta property="og:url" content="https://akitalabsinc.github.io/solis/getting-started/">
-  <meta property="og:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg">
+  <meta property="og:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Getting Started with Solis | ESP32 Hydroponics Setup">
+  <meta name="twitter:title" content="Getting Started with Solis | Hydroponics Controller Setup">
   <meta name="twitter:description" content="Choose your Solis controller, configure the first unit, apply a crop recipe and expand to a hydroponic fleet.">
-  <meta name="twitter:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg">
+  <meta name="twitter:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=2">
   <meta name="twitter:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
   <script type="application/ld+json">
   {
@@ -39,7 +39,7 @@
         "url": "https://akitalabsinc.github.io/solis/getting-started/",
         "mainEntityOfPage": "https://akitalabsinc.github.io/solis/getting-started/",
         "headline": "Getting started with Solis",
-        "description": "Set up a Solis hydroponics controller, apply a crop recipe and connect multiple ESP32 units to a shared dashboard.",
+        "description": "Set up a Solis hydroponics controller, apply a crop recipe and connect multiple units to a shared dashboard.",
         "inLanguage": "en-CA",
         "isPartOf": {"@id": "https://akitalabsinc.github.io/solis/#website"},
         "about": {"@id": "https://akitalabsinc.github.io/solis/#solis"},
@@ -49,7 +49,7 @@
           "name": "Akita Labs Inc.",
           "url": "https://akitalabs.ca/"
         },
-        "image": "https://akitalabsinc.github.io/solis/assets/solis-share.jpg"
+        "image": "https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=2"
       },
       {
         "@type": "BreadcrumbList",
@@ -98,7 +98,7 @@
       <article class="guide-content" aria-label="Solis setup guide">
         <section id="hardware" aria-labelledby="hardware-title">
           <h2 id="hardware-title">Choose your hardware and mode</h2>
-          <p>Solis firmware supports the ESP-WROOM-32 and Heltec WiFi LoRa 32 V3. The Heltec board adds LoRa telemetry. Select a 4- or 8-channel relay module to match the equipment you want to control. Sensor readings depend on the probes installed on each unit.</p>
+          <p>Select a 4- or 8-channel relay module to match the equipment you want to control. Sensor readings depend on the probes installed on each unit. Heltec WiFi LoRa 32 V3 configurations also support LoRa telemetry.</p>
           <dl>
             <div><dt>Basic mode</dt><dd>Use temperature and fluid-level monitoring with scheduled lights, pump and fan. Humidity appears when a compatible sensor is installed.</dd></div>
             <div><dt>Advanced mode</dt><dd>Add pH and TDS targets, misting, and sensor-driven pump, fan or mist policies using valid sensor readings.</dd></div>

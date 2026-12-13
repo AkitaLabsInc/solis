@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Solis | ESP32 Hydroponics Monitoring &amp; Automation</title>
-  <meta name="description" content="Monitor pH, TDS, temperature and fluid level with Solis. Automate pumps, lights and airflow on ESP32 and oversee multiple hydroponic systems from one dashboard.">
-  <meta name="keywords" content="Solis hydroponics, ESP32 hydroponics controller, hydroponics monitoring, grow automation, pH monitoring, TDS monitoring, MQTT, Home Assistant, Akita Labs Inc.">
+  <title>Solis | Hydroponics Monitoring &amp; Automation</title>
+  <meta name="description" content="Monitor pH, TDS, temperature and fluid level with Solis. Automate pumps, lights and airflow locally and oversee multiple hydroponic systems from one dashboard.">
+  <meta name="keywords" content="Solis hydroponics, hydroponics controller, hydroponics monitoring, grow automation, pH monitoring, TDS monitoring, MQTT, Home Assistant, Akita Labs Inc.">
   <meta name="author" content="Akita Labs Inc.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f7f8f2">
@@ -17,17 +17,17 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_CA">
   <meta property="og:site_name" content="Solis by Akita Labs Inc.">
-  <meta property="og:title" content="Solis | ESP32 Hydroponics Monitoring &amp; Automation">
+  <meta property="og:title" content="Solis | Hydroponics Monitoring &amp; Automation">
   <meta property="og:description" content="Monitor your hydroponic system, automate plant care on Solis controllers, and see all your units from one dashboard.">
   <meta property="og:url" content="https://akitalabsinc.github.io/solis/">
-  <meta property="og:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg">
+  <meta property="og:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Solis | ESP32 Hydroponics Monitoring &amp; Automation">
+  <meta name="twitter:title" content="Solis | Hydroponics Monitoring &amp; Automation">
   <meta name="twitter:description" content="Monitor your hydroponic system, automate plant care on Solis controllers, and see all your units from one dashboard.">
-  <meta name="twitter:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg">
+  <meta name="twitter:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=2">
   <meta name="twitter:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
   <script type="application/ld+json">
   {
@@ -59,7 +59,7 @@
         "@type": "WebPage",
         "@id": "https://akitalabsinc.github.io/solis/#webpage",
         "url": "https://akitalabsinc.github.io/solis/",
-        "name": "Solis | ESP32 Hydroponics Monitoring & Automation",
+        "name": "Solis | Hydroponics Monitoring & Automation",
         "inLanguage": "en-CA",
         "isPartOf": {"@id": "https://akitalabsinc.github.io/solis/#website"},
         "mainEntity": {"@id": "https://akitalabsinc.github.io/solis/#solis"}
@@ -69,7 +69,7 @@
         "@id": "https://akitalabsinc.github.io/solis/#solis",
         "name": "Solis",
         "url": "https://akitalabsinc.github.io/solis/",
-        "description": "ESP32 hydroponics monitoring and automation firmware with a browser-based dashboard, crop recipes and multi-controller fleet views.",
+        "description": "Hydroponics monitoring and automation firmware with a browser-based dashboard, crop recipes and multi-controller fleet views.",
         "applicationCategory": "UtilitiesApplication",
         "publisher": {"@id": "https://akitalabs.ca/#organization"},
         "screenshot": [
@@ -85,7 +85,7 @@
           "MQTT, Home Assistant discovery and optional LoRa telemetry",
           "Optional AI crop advice and bounded schedule review"
         ],
-        "softwareRequirements": "ESP-WROOM-32 or Heltec WiFi LoRa 32 V3. A web browser is required to open the operator interface."
+        "softwareRequirements": "Compatible Solis controller hardware and a web browser for the operator interface."
       }
     ]
   }
@@ -131,7 +131,7 @@
     <div class="container">
       <dl class="spec-strip" aria-label="Solis at a glance">
         <div><dt>Crop library</dt><dd>52 adjustable presets</dd></div>
-        <div><dt>Controller firmware</dt><dd>Two ESP32 board options</dd></div>
+        <div><dt>Equipment control</dt><dd>Local automation</dd></div>
         <div><dt>Operator interface</dt><dd>Local dashboard and wallboard</dd></div>
         <div><dt>Integrations</dt><dd>MQTT and Home Assistant</dd></div>
       </dl>
@@ -218,7 +218,7 @@
           <a class="text-link" href="./getting-started/">Read the Solis setup guide <span aria-hidden="true">↗</span></a>
         </div>
         <dl class="system-list">
-          <div><dt>Supported boards</dt><dd>ESP-WROOM-32 and Heltec WiFi LoRa 32 V3. LoRa telemetry is available on the Heltec board.</dd></div>
+          <div><dt>Wireless telemetry</dt><dd>LoRa telemetry is available on Heltec WiFi LoRa 32 V3 configurations.</dd></div>
           <div><dt>Equipment control</dt><dd>4- or 8-channel relay configurations, manual overrides, configurable schedules and pump runtime limits.</dd></div>
           <div><dt>Connected tools</dt><dd>MQTT telemetry and Home Assistant discovery. A local Linux host can run the fleet proxy for multi-controller views.</dd></div>
           <div><dt>Optional AI</dt><dd>Connect a supported local or hosted model for crop advice or dry-run schedule review. The firmware enforces equipment limits.</dd></div>

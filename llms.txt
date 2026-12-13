@@ -1,8 +1,8 @@
 # Solis by Akita Labs Inc.
 
-> Solis is ESP32 firmware for hydroponic monitoring and automation. It provides a local browser dashboard, crop presets and schedules, and a fleet dashboard and wallboard for multiple controllers.
+> Solis is hydroponic monitoring and automation firmware. It provides a local browser dashboard, crop presets and schedules, and a fleet dashboard and wallboard for multiple controllers.
 
-Solis supports ESP-WROOM-32 and Heltec WiFi LoRa 32 V3. Readings depend on compatible installed sensors and can include temperature, humidity, pH, total dissolved solids (TDS), and fluid level. Crop Auto executes saved care schedules on the controller. MQTT, Home Assistant discovery, Heltec LoRa telemetry, and AI crop review are available depending on the configuration.
+Readings depend on compatible installed sensors and can include temperature, humidity, pH, total dissolved solids (TDS), and fluid level. Crop Auto executes saved care schedules on the controller. MQTT, Home Assistant discovery, Heltec LoRa telemetry, and AI crop review are available depending on the configuration.
 
 ## Product and setup
 
