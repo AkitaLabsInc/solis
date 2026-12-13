@@ -99,7 +99,8 @@
       <article class="guide-content" aria-label="Solis setup guide">
         <section id="hardware" aria-labelledby="hardware-title">
           <h2 id="hardware-title">Choose your hardware and mode</h2>
-          <p>Select a 4- or 8-channel relay module to match the equipment you want to control. Sensor readings depend on the probes installed on each unit. Heltec WiFi LoRa 32 V3 configurations also support LoRa telemetry.</p>
+          <p>Count the outputs you need for your pump, light zones, fan and optional misting. Select a 4- or 8-channel relay module to match. An 8-channel module supports up to five independent light zones in Basic mode.</p>
+          <p>Choose sensors for the measurements you want to track. A reservoir float switch enables low-fluid pump protection when configured. Temperature and humidity require compatible sensors, and pH and TDS readings use their own probes and calibration settings.</p>
           <dl>
             <div><dt>Basic mode</dt><dd>Use temperature and fluid-level monitoring with scheduled lights, pump and fan. Humidity appears when a compatible sensor is installed.</dd></div>
             <div><dt>Advanced mode</dt><dd>Add pH and TDS targets, misting, and sensor-driven pump, fan or mist policies using valid sensor readings.</dd></div>
@@ -144,8 +145,8 @@
           <h2 id="questions-title">Common questions</h2>
           <h3>Does Solis need a cloud account?</h3>
           <p>The controller serves its browser interface on your local network, and Crop Auto runs on-device. A hosted AI provider is optional and requires its own connection and credentials.</p>
-          <h3>Which sensors report humidity?</h3>
-          <p>Solis supports humidity readings from BME280 and DHT11 sensors. A BMP280 supplies temperature with Solis. Pair it with a supported humidity sensor or choose a BME280 if you need a humidity reading.</p>
+          <h3>How do I track relative humidity?</h3>
+          <p>Use a compatible humidity sensor or a combined temperature and humidity sensor. Verify the humidity reading on the dashboard during setup.</p>
           <h3>Does Solis store long-term chart history?</h3>
           <p>The built-in device charts keep short-term readings in memory. For retained history, publish telemetry over MQTT to an external store such as InfluxDB and use a dashboard such as Grafana.</p>
         </section>
