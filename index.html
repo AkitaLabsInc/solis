@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Solis | Hydroponics Monitoring &amp; Automation</title>
-  <meta name="description" content="Monitor pH, TDS, temperature and fluid level with Solis. Automate pumps, lights and airflow locally and oversee multiple hydroponic systems from one dashboard.">
-  <meta name="keywords" content="Solis hydroponics, hydroponics controller, hydroponics monitoring, grow automation, pH monitoring, TDS monitoring, MQTT, Home Assistant, Akita Labs Inc.">
+  <title>Solis | Hydroponics Monitoring &amp; AI Automation</title>
+  <meta name="description" content="Monitor your hydroponic system and automate pumps, lights and fans. Solis Adaptive AI can review sensor trends and adjust crop care as growing conditions change.">
+  <meta name="keywords" content="Solis hydroponics, AI hydroponics, adaptive grow automation, hydroponics controller, hydroponics monitoring, pH monitoring, TDS monitoring, MQTT, Home Assistant, Akita Labs Inc.">
   <meta name="author" content="Akita Labs Inc.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f7f8f2">
@@ -13,20 +13,20 @@
   <link rel="sitemap" type="application/xml" href="./sitemap.xml">
   <link rel="icon" type="image/png" href="./assets/solis-favicon.png">
   <link rel="preload" href="./assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/site.css?v=2">
+  <link rel="stylesheet" href="./assets/site.css?v=3">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_CA">
   <meta property="og:site_name" content="Solis by Akita Labs Inc.">
-  <meta property="og:title" content="Solis | Hydroponics Monitoring &amp; Automation">
-  <meta property="og:description" content="Monitor your hydroponic system, automate plant care on Solis controllers, and see all your units from one dashboard.">
+  <meta property="og:title" content="Solis | Hydroponics Monitoring &amp; AI Automation">
+  <meta property="og:description" content="Monitor your hydroponic system, automate plant care locally, and use Adaptive AI to adjust the care plan as growing conditions change.">
   <meta property="og:url" content="https://akitalabsinc.github.io/solis/">
   <meta property="og:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Solis | Hydroponics Monitoring &amp; Automation">
-  <meta name="twitter:description" content="Monitor your hydroponic system, automate plant care on Solis controllers, and see all your units from one dashboard.">
+  <meta name="twitter:title" content="Solis | Hydroponics Monitoring &amp; AI Automation">
+  <meta name="twitter:description" content="Monitor your hydroponic system, automate plant care locally, and use Adaptive AI to adjust the care plan as growing conditions change.">
   <meta name="twitter:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=3">
   <meta name="twitter:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
   <script type="application/ld+json">
@@ -59,7 +59,7 @@
         "@type": "WebPage",
         "@id": "https://akitalabsinc.github.io/solis/#webpage",
         "url": "https://akitalabsinc.github.io/solis/",
-        "name": "Solis | Hydroponics Monitoring & Automation",
+        "name": "Solis | Hydroponics Monitoring & AI Automation",
         "inLanguage": "en-CA",
         "isPartOf": {"@id": "https://akitalabsinc.github.io/solis/#website"},
         "mainEntity": {"@id": "https://akitalabsinc.github.io/solis/#solis"}
@@ -69,7 +69,7 @@
         "@id": "https://akitalabsinc.github.io/solis/#solis",
         "name": "Solis",
         "url": "https://akitalabsinc.github.io/solis/",
-        "description": "Hydroponics monitoring and automation firmware with a browser-based dashboard, crop recipes and multi-controller fleet views.",
+        "description": "Hydroponics monitoring and automation firmware with crop recipes, optional Adaptive AI reviews and multi-controller fleet views.",
         "applicationCategory": "UtilitiesApplication",
         "publisher": {"@id": "https://akitalabs.ca/#organization"},
         "screenshot": [
@@ -83,7 +83,8 @@
           "52 adjustable crop presets with growth timers",
           "Multi-controller dashboard and wallboard",
           "MQTT, Home Assistant discovery and optional LoRa telemetry",
-          "Optional AI crop advice and bounded schedule review"
+          "Optional AI crop advice and scheduled reviews using sensor trends, the selected crop and its estimated growth stage",
+          "Dry-run AI recommendations or automatic application of validated changes to targets, schedules and planned crop duration"
         ],
         "softwareRequirements": "Compatible Solis controller hardware and a web browser for the operator interface."
       }
@@ -112,7 +113,7 @@
     <section class="container hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <h1 id="hero-title">Hydroponics,<br><em>under control.</em></h1>
-        <p class="hero-description">Solis monitors your grow, runs pumps, lights and fans on local schedules, and lets you see every controller from one dashboard.</p>
+        <p class="hero-description">Solis monitors your grow and runs pumps, lights and fans locally. Optional <a href="#adaptive-ai">Adaptive AI</a> can use sensor trends and crop progress to adjust care as conditions change.</p>
         <div class="actions">
           <a class="button button-primary" href="#screenshots">View screenshots <span aria-hidden="true">↓</span></a>
           <a class="button button-outline" href="./getting-started/">Getting started <span aria-hidden="true">↗</span></a>
@@ -160,6 +161,21 @@
             <p>Compare controller availability, alerts and automation status in a fleet dashboard. Use the wallboard to put several unit displays side by side on a shared screen.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="adaptive-ai section" id="adaptive-ai" aria-labelledby="adaptive-title">
+      <div class="container deployment-grid">
+        <div>
+          <h2 id="adaptive-title">Plant care that adapts as your crop grows.</h2>
+          <p class="deployment-lead">Start with a crop recipe and a growth timer. At each scheduled review, a connected AI model uses current readings, recent sensor trends and the crop’s estimated growth stage to reassess the care plan.</p>
+          <a class="text-link" href="./getting-started/#adaptive-ai">Set up Adaptive AI <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="system-list">
+          <div><dt>Adjust the care plan</dt><dd>Solis can revise temperature targets, light hours, pump and fan cycles, and the planned grow duration. For example, a review can suggest more fan time when temperatures rise during the light cycle.</dd></div>
+          <div><dt>Review first or apply automatically</dt><dd>Use dry-run mode to inspect recommendations. Enable automatic application when you want Solis to apply valid changes between check-ins.</dd></div>
+          <div><dt>Keep control local</dt><dd>The controller runs the equipment, enforces pump protection and runtime limits, and respects manual overrides. Local schedules continue while reviews run or the AI provider is unavailable.</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -221,7 +237,7 @@
           <div><dt>Wireless telemetry</dt><dd>LoRa telemetry is available on Heltec WiFi LoRa 32 V3 configurations.</dd></div>
           <div><dt>Equipment control</dt><dd>4- or 8-channel relay configurations, manual overrides, configurable schedules and pump runtime limits.</dd></div>
           <div><dt>Connected tools</dt><dd>MQTT telemetry and Home Assistant discovery. A local Linux host can run the fleet proxy for multi-controller views.</dd></div>
-          <div><dt>Optional AI</dt><dd>Connect a supported local or hosted model for crop advice or dry-run schedule review. The firmware enforces equipment limits.</dd></div>
+          <div><dt>AI providers</dt><dd>Use a supported model on your local network, such as one served by Ollama, or connect a supported hosted provider.</dd></div>
         </dl>
       </div>
     </section>

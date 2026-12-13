@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Getting Started with Solis | Hydroponics Controller Setup</title>
-  <meta name="description" content="Set up a Solis hydroponics controller, choose Basic or Advanced mode, apply a crop recipe, and connect multiple units to one fleet dashboard.">
-  <meta name="keywords" content="Solis setup, hydroponics controller setup, crop recipes, grow schedules, fleet dashboard">
+  <meta name="description" content="Set up a Solis hydroponics controller, apply a crop recipe, configure Adaptive AI and connect multiple units to a fleet dashboard.">
+  <meta name="keywords" content="Solis setup, hydroponics controller setup, crop recipes, grow schedules, Adaptive AI, fleet dashboard">
   <meta name="author" content="Akita Labs Inc.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f7f8f2">
@@ -13,12 +13,12 @@
   <link rel="sitemap" type="application/xml" href="../sitemap.xml">
   <link rel="icon" type="image/png" href="../assets/solis-favicon.png">
   <link rel="preload" href="../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/site.css?v=2">
+  <link rel="stylesheet" href="../assets/site.css?v=3">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_CA">
   <meta property="og:site_name" content="Solis by Akita Labs Inc.">
   <meta property="og:title" content="Getting Started with Solis | Hydroponics Controller Setup">
-  <meta property="og:description" content="Choose your Solis controller, configure the first unit, apply a crop recipe and expand to a hydroponic fleet.">
+  <meta property="og:description" content="Set up a Solis controller, apply a crop recipe, configure Adaptive AI and expand to a hydroponic fleet.">
   <meta property="og:url" content="https://akitalabsinc.github.io/solis/getting-started/">
   <meta property="og:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=3">
   <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
   <meta property="og:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Getting Started with Solis | Hydroponics Controller Setup">
-  <meta name="twitter:description" content="Choose your Solis controller, configure the first unit, apply a crop recipe and expand to a hydroponic fleet.">
+  <meta name="twitter:description" content="Set up a Solis controller, apply a crop recipe, configure Adaptive AI and expand to a hydroponic fleet.">
   <meta name="twitter:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg?v=3">
   <meta name="twitter:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
   <script type="application/ld+json">
@@ -39,7 +39,7 @@
         "url": "https://akitalabsinc.github.io/solis/getting-started/",
         "mainEntityOfPage": "https://akitalabsinc.github.io/solis/getting-started/",
         "headline": "Getting started with Solis",
-        "description": "Set up a Solis hydroponics controller, apply a crop recipe and connect multiple units to a shared dashboard.",
+        "description": "Set up a Solis hydroponics controller, apply a crop recipe, configure Adaptive AI and connect multiple units to a shared dashboard.",
         "inLanguage": "en-CA",
         "isPartOf": {"@id": "https://akitalabsinc.github.io/solis/#website"},
         "about": {"@id": "https://akitalabsinc.github.io/solis/#solis"},
@@ -90,6 +90,7 @@
           <li><a href="#hardware">Hardware and modes</a></li>
           <li><a href="#first-unit">Configure the first unit</a></li>
           <li><a href="#crop-recipes">Use a crop recipe</a></li>
+          <li><a href="#adaptive-ai">Configure Adaptive AI</a></li>
           <li><a href="#fleet">Set up a fleet</a></li>
           <li><a href="#questions">Common questions</a></li>
         </ul>
@@ -120,8 +121,17 @@
           <h2 id="crop-recipes-title">Apply a crop recipe and start a timer</h2>
           <p>Open Growing settings to browse 52 presets for herbs, leafy greens, fruiting crops, microgreens and other crops. Preview the crop’s light window, temperature target and irrigation cycle. Select <strong>Apply Selected Preset</strong>, adjust the plan for your equipment, and save it.</p>
           <p>Check whether the recipe estimates duration from sowing, transplanting or an established plant. Start the growth timer at that point. The timer can pause or complete while the saved care schedule continues running.</p>
-          <h3>Optional AI review</h3>
-          <p>Crop Auto runs on the controller without a model. For Solis AI advice or plan review, connect a supported local or hosted model, test the saved provider, and review a dry-run proposal before enabling automatic application. The controller enforces manual overrides, fluid-level protection and runtime limits.</p>
+        </section>
+
+        <section id="adaptive-ai" aria-labelledby="adaptive-ai-title">
+          <h2 id="adaptive-ai-title">Configure Adaptive AI</h2>
+          <p>Crop Auto runs your saved recipe on the controller. Adaptive AI adds periodic reviews that use sensor readings, recent trends and the estimated stage from the growth timer. The AI can recommend keeping the current plan or changing targets, light hours, pump and fan cycles, misting where available, or the planned grow duration.</p>
+          <ol>
+            <li>Open the controller’s AI settings, enable <strong>AI Advisor</strong>, and connect a supported local or hosted model. Save the settings and select <strong>Test Saved Provider</strong>.</li>
+            <li>Enable <strong>AI Supervisor</strong> and set the review interval. With automatic application off, select <strong>Review Crop Now</strong> to see a dry-run recommendation.</li>
+            <li>When you want Solis to apply valid recommendations, enable <strong>Apply Supervisor Changes Automatically</strong> and save. Check the result and the current plan in the controller.</li>
+          </ol>
+          <p>Applied changes take effect during operation. Save the current settings to keep those changes across a restart. The controller continues to enforce fluid-level protection, runtime limits and manual overrides.</p>
         </section>
 
         <section id="fleet" aria-labelledby="fleet-title">

@@ -4,9 +4,12 @@
 
 Readings depend on compatible installed sensors and can include temperature, humidity, pH, total dissolved solids (TDS), and fluid level. Crop Auto executes saved care schedules on the controller. MQTT, Home Assistant discovery, Heltec LoRa telemetry, and AI crop review are available depending on the configuration.
 
+Optional Adaptive AI uses current readings, recent trends, the selected crop and its estimated growth stage to review the care plan on a schedule. A supported local or hosted model can suggest changes to targets, equipment schedules and planned crop duration. Solis supports dry-run review or automatic application of validated changes. The controller runs local automation and enforces fluid-level protection, runtime limits and manual overrides.
+
 ## Product and setup
 
 - [Solis product overview](https://akitalabsinc.github.io/solis/): Core capabilities, supported boards, integrations, and contact information.
+- [Adaptive AI for hydroponic growing](https://akitalabsinc.github.io/solis/#adaptive-ai): How Solis uses recent sensor data and crop context to adjust care over time.
 - [Getting started with Solis](https://akitalabsinc.github.io/solis/getting-started/): Hardware selection, Basic and Advanced modes, single-unit setup, crop recipes, fleet setup, and common questions.
 - [Solis screenshots](https://akitalabsinc.github.io/solis/#screenshots): Device dashboard, fleet dashboard, and wallboard shown with demo data.
 
