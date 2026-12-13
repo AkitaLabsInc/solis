@@ -1,4 +1,4 @@
-# Solis website
+# <img src="assets/solis-favicon.png" width="28" height="28" alt=""> Solis website
 
 [Solis](https://akitalabsinc.github.io/solis/) is a hydroponics monitoring and automation system from [Akita Labs Inc.](https://akitalabs.ca/). The public site includes the [setup guide](https://akitalabsinc.github.io/solis/getting-started/) and [interface screenshots](https://akitalabsinc.github.io/solis/#screenshots).
 
