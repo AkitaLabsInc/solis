@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting Started with Solis | ESP32 Hydroponics Setup</title>
+  <meta name="description" content="Set up a Solis hydroponics controller, choose Basic or Advanced mode, apply a crop recipe, and connect multiple ESP32 units to one fleet dashboard.">
+  <meta name="keywords" content="Solis setup, ESP32 hydroponics, hydroponics controller setup, crop recipes, grow schedules, fleet dashboard">
+  <meta name="author" content="Akita Labs Inc.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f7f8f2">
+  <link rel="canonical" href="https://akitalabsinc.github.io/solis/getting-started/">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <link rel="icon" type="image/png" href="../assets/solis-icon.png">
+  <link rel="preload" href="../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:site_name" content="Solis by Akita Labs Inc.">
+  <meta property="og:title" content="Getting Started with Solis | ESP32 Hydroponics Setup">
+  <meta property="og:description" content="Choose your Solis controller, configure the first unit, apply a crop recipe and expand to a hydroponic fleet.">
+  <meta property="og:url" content="https://akitalabsinc.github.io/solis/getting-started/">
+  <meta property="og:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Getting Started with Solis | ESP32 Hydroponics Setup">
+  <meta name="twitter:description" content="Choose your Solis controller, configure the first unit, apply a crop recipe and expand to a hydroponic fleet.">
+  <meta name="twitter:image" content="https://akitalabsinc.github.io/solis/assets/solis-share.jpg">
+  <meta name="twitter:image:alt" content="Solis hydroponics monitoring and automation, beside a greenhouse of leafy greens">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://akitalabsinc.github.io/solis/getting-started/#guide",
+        "url": "https://akitalabsinc.github.io/solis/getting-started/",
+        "mainEntityOfPage": "https://akitalabsinc.github.io/solis/getting-started/",
+        "headline": "Getting started with Solis",
+        "description": "Set up a Solis hydroponics controller, apply a crop recipe and connect multiple ESP32 units to a shared dashboard.",
+        "inLanguage": "en-CA",
+        "isPartOf": {"@id": "https://akitalabsinc.github.io/solis/#website"},
+        "about": {"@id": "https://akitalabsinc.github.io/solis/#solis"},
+        "author": {
+          "@type": "Organization",
+          "@id": "https://akitalabs.ca/#organization",
+          "name": "Akita Labs Inc.",
+          "url": "https://akitalabs.ca/"
+        },
+        "image": "https://akitalabsinc.github.io/solis/assets/solis-share.jpg"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Solis", "item": "https://akitalabsinc.github.io/solis/"},
+          {"@type": "ListItem", "position": 2, "name": "Getting started", "item": "https://akitalabsinc.github.io/solis/getting-started/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="../" aria-label="Solis home"><img src="../assets/solis-icon.png" width="36" height="36" alt=""> Solis</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../#features">Features</a>
+        <a href="../#screenshots">Screenshots</a>
+        <a href="./" aria-current="page">Getting started</a>
+      </nav>
+      <a class="button button-outline header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="guide-hero">
+      <div class="container guide-header">
+        <p class="eyebrow">Solis setup guide</p>
+        <h1>Getting started<br>with Solis.</h1>
+        <p>Choose your hardware, configure one hydroponic controller, and verify local schedules before adding it to a fleet.</p>
+      </div>
+    </div>
+
+    <div class="container guide-grid">
+      <nav class="guide-nav" aria-label="On this page">
+        <p class="eyebrow">On this page</p>
+        <ul>
+          <li><a href="#hardware">Hardware and modes</a></li>
+          <li><a href="#first-unit">Configure the first unit</a></li>
+          <li><a href="#crop-recipes">Use a crop recipe</a></li>
+          <li><a href="#fleet">Set up a fleet</a></li>
+          <li><a href="#questions">Common questions</a></li>
+        </ul>
+      </nav>
+
+      <article class="guide-content" aria-label="Solis setup guide">
+        <section id="hardware" aria-labelledby="hardware-title">
+          <h2 id="hardware-title">Choose your hardware and mode</h2>
+          <p>Solis firmware supports the ESP-WROOM-32 and Heltec WiFi LoRa 32 V3. The Heltec board adds LoRa telemetry. Select a 4- or 8-channel relay module to match the equipment you want to control. Sensor readings depend on the probes installed on each unit.</p>
+          <dl>
+            <div><dt>Basic mode</dt><dd>Use temperature and fluid-level monitoring with scheduled lights, pump and fan. Humidity appears when a compatible sensor is installed.</dd></div>
+            <div><dt>Advanced mode</dt><dd>Add pH and TDS targets, misting, and sensor-driven pump, fan or mist policies using valid sensor readings.</dd></div>
+          </dl>
+        </section>
+
+        <section id="first-unit" aria-labelledby="first-unit-title">
+          <h2 id="first-unit-title">Configure the first unit</h2>
+          <ol>
+            <li>Start with a controller running Solis firmware. On a new unit, join its Solis setup Wi-Fi network and open the controller’s setup page. On an existing unit, open Configuration from its LAN dashboard.</li>
+            <li>Set a unique hostname and controller password, connect to 2.4 GHz Wi-Fi, and open the dashboard on your local network.</li>
+            <li>Choose Basic or Advanced mode, enable the installed sensors, and match the relay assignments to the actual equipment.</li>
+            <li>Set the local time zone and check that the controller clock is valid. Confirm sensor readings and verify each output, the low-fluid pump interlock and manual override before enabling schedules.</li>
+            <li>Select Crop Auto when you’re ready to run the saved plan. Check the dashboard after enabling it to verify the expected schedule and output states.</li>
+          </ol>
+        </section>
+
+        <section id="crop-recipes" aria-labelledby="crop-recipes-title">
+          <h2 id="crop-recipes-title">Apply a crop recipe and start a timer</h2>
+          <p>Open Growing settings to browse 52 presets for herbs, leafy greens, fruiting crops, microgreens and other crops. Preview the crop’s light window, temperature target and irrigation cycle. Select <strong>Apply Selected Preset</strong>, adjust the plan for your equipment, and save it.</p>
+          <p>Check whether the recipe estimates duration from sowing, transplanting or an established plant. Start the growth timer at that point. The timer can pause or complete while the saved care schedule continues running.</p>
+          <h3>Optional AI review</h3>
+          <p>Crop Auto runs on the controller without a model. For Solis AI advice or plan review, connect a supported local or hosted model, test the saved provider, and review a dry-run proposal before enabling automatic application. The controller enforces manual overrides, fluid-level protection and runtime limits.</p>
+        </section>
+
+        <section id="fleet" aria-labelledby="fleet-title">
+          <h2 id="fleet-title">Set up a fleet dashboard</h2>
+          <p>Once each controller works on its own, run the Solis fleet proxy on a local Linux host. Add the controllers by their LAN addresses and select the primary unit. The fleet dashboard compares controller availability, automation and alerts, and the wallboard shows unit displays side by side.</p>
+          <p>Give each unit a name that makes its rack or location clear. Check that the dashboard identifies an unavailable demo or test unit and that each tile opens the expected controller. See the <a href="../#screenshots">fleet dashboard and wallboard screenshots</a>.</p>
+        </section>
+
+        <section id="questions" aria-labelledby="questions-title">
+          <h2 id="questions-title">Common questions</h2>
+          <h3>Does Solis need a cloud account?</h3>
+          <p>The controller serves its browser interface on your local network, and Crop Auto runs on-device. A hosted AI provider is optional and requires its own connection and credentials.</p>
+          <h3>Which sensors report humidity?</h3>
+          <p>Solis supports humidity readings from BME280 and DHT11 sensors. A BMP280 supplies temperature with Solis. Pair it with a supported humidity sensor or choose a BME280 if you need a humidity reading.</p>
+          <h3>Does Solis store long-term chart history?</h3>
+          <p>The built-in device charts keep short-term readings in memory. For retained history, publish telemetry over MQTT to an external store such as InfluxDB and use a dashboard such as Grafana.</p>
+        </section>
+      </article>
+    </div>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div>
+          <h2 id="contact-title">Have a Solis setup question?</h2>
+          <p>Include your controller board, the sensors you want to use and how many units you’re planning.</p>
+        </div>
+        <a class="button button-dark" href="mailto:info@akitalabs.ca?subject=Solis%20setup">Email Akita Labs <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="wordmark" href="../" aria-label="Solis home"><img src="../assets/solis-icon.png" width="34" height="34" alt=""> Solis</a>
+        <p>Hydroponics monitoring and automation</p>
+      </div>
+      <address>
+        <strong>Akita Labs Inc.</strong><br>
+        4551 Zimmerman Ave<br>
+        Niagara Falls, ON, Canada
+      </address>
+      <div class="footer-links">
+        <a href="https://akitalabs.ca/">akitalabs.ca <span aria-hidden="true">↗</span></a>
+        <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
