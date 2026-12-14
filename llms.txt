@@ -11,7 +11,7 @@ Optional Adaptive AI uses current readings, recent trends, the selected crop and
 - [Solis product overview](https://akitalabsinc.github.io/solis/): Core capabilities, sensor inputs, equipment control, and contact information.
 - [Adaptive AI for hydroponic growing](https://akitalabsinc.github.io/solis/#adaptive-ai): How Solis uses recent sensor data and crop context to adjust care over time.
 - [Getting started with Solis](https://akitalabsinc.github.io/solis/getting-started/): Hardware selection, Basic and Advanced modes, single-unit setup, crop recipes, fleet setup, and common questions.
-- [Solis screenshots](https://akitalabsinc.github.io/solis/#screenshots): Advanced-mode demo captures of the device dashboard, fleet dashboard, and wallboard.
+- [Solis screenshots](https://akitalabsinc.github.io/solis/#screenshots): Advanced-mode demo captures of the controller overview, sensor history and equipment timeline, fleet dashboard, and wallboard.
 
 ## Publisher
 

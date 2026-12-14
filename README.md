@@ -4,4 +4,8 @@
 
 GitHub Pages publishes the static HTML, styles and assets from the root of `main`. Preview the site locally with `python -m http.server 8000` from this directory.
 
+![Solis Advanced controller dashboard with crop progress and sensor charts](assets/solis-device-dashboard.webp)
+
+[Sensor history](assets/solis-dashboard-charts.webp) · [Fleet dashboard](assets/solis-fleet-dashboard.webp) · [Fleet wallboard](assets/solis-fleet-wallboard.webp)
+
 For Solis inquiries, contact [info@akitalabs.ca](mailto:info@akitalabs.ca).

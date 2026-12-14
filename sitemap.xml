@@ -3,7 +3,9 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://akitalabsinc.github.io/solis/</loc>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://akitalabsinc.github.io/solis/assets/solis-device-dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://akitalabsinc.github.io/solis/assets/solis-dashboard-charts.webp</image:loc></image:image>
     <image:image><image:loc>https://akitalabsinc.github.io/solis/assets/solis-fleet-dashboard.webp</image:loc></image:image>
     <image:image><image:loc>https://akitalabsinc.github.io/solis/assets/solis-fleet-wallboard.webp</image:loc></image:image>
   </url>

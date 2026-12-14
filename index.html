@@ -13,7 +13,7 @@
   <link rel="sitemap" type="application/xml" href="./sitemap.xml">
   <link rel="icon" type="image/png" href="./assets/solis-favicon.png">
   <link rel="preload" href="./assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/site.css?v=3">
+  <link rel="stylesheet" href="./assets/site.css?v=4">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_CA">
   <meta property="og:site_name" content="Solis by Akita Labs Inc.">
@@ -74,8 +74,9 @@
         "publisher": {"@id": "https://akitalabs.ca/#organization"},
         "screenshot": [
           "https://akitalabsinc.github.io/solis/assets/solis-device-dashboard.webp",
-          "https://akitalabsinc.github.io/solis/assets/solis-fleet-wallboard.webp",
-          "https://akitalabsinc.github.io/solis/assets/solis-fleet-dashboard.webp"
+          "https://akitalabsinc.github.io/solis/assets/solis-dashboard-charts.webp",
+          "https://akitalabsinc.github.io/solis/assets/solis-fleet-dashboard.webp",
+          "https://akitalabsinc.github.io/solis/assets/solis-fleet-wallboard.webp"
         ],
         "featureList": [
           "Hydroponic pH, TDS, temperature, humidity and fluid-level monitoring with compatible sensors",
@@ -184,43 +185,55 @@
       <div class="container">
         <div class="section-intro">
           <h2 id="screenshots-title">See Solis in action.</h2>
-          <p>The device dashboard, fleet dashboard and wallboard show demo controllers running in Advanced mode. Open any capture to see it at full size.</p>
+          <p>Explore the controller dashboard, its history charts, and the fleet views with simulated Advanced-mode readings. Open a screenshot at full size.</p>
         </div>
         <div class="gallery-grid">
-          <figure class="capture capture-primary">
+          <figure class="capture">
             <div class="capture-image">
-              <img src="./assets/solis-device-dashboard.webp?v=3" width="1440" height="1100" loading="lazy" decoding="async" alt="Solis dashboard in Advanced mode showing crop progress, pH and TDS readings, climate monitoring and mist control">
+              <img src="./assets/solis-device-dashboard.webp?v=4" width="1440" height="1100" loading="lazy" decoding="async" alt="Solis Advanced dashboard with crop progress, live pH and TDS, and temperature and humidity charts with sample statistics">
             </div>
             <figcaption>
               <div>
                 <h3>Advanced dashboard</h3>
-                <p>Track pH, TDS, temperature and humidity alongside the growth cycle, mist controls and AI review status.</p>
+                <p>See live readings, crop progress and equipment controls together.</p>
               </div>
-              <a class="image-link" href="./assets/solis-device-dashboard.webp?v=3" aria-label="Open the full-size Advanced dashboard screenshot"><span aria-hidden="true">↗</span></a>
+              <a class="image-link" href="./assets/solis-device-dashboard.webp?v=4" aria-label="Open the full-size Advanced dashboard screenshot"><span aria-hidden="true">↗</span></a>
             </figcaption>
           </figure>
           <figure class="capture">
             <div class="capture-image">
-              <img src="./assets/solis-fleet-dashboard.webp?v=3" width="1440" height="1100" loading="lazy" decoding="async" alt="Solis fleet dashboard with five online Advanced-mode units, average pH and TDS, availability and automation coverage">
+              <img src="./assets/solis-dashboard-charts.webp" width="1440" height="1260" loading="lazy" decoding="async" alt="Advanced Solis charts showing temperature, humidity, pH and TDS trends, target bands, and a reservoir and relay timeline">
+            </div>
+            <figcaption>
+              <div>
+                <h3>Sensor history and activity</h3>
+                <p>Inspect recorded samples, compare target bands and review when equipment ran.</p>
+              </div>
+              <a class="image-link" href="./assets/solis-dashboard-charts.webp" aria-label="Open the full-size sensor history and activity screenshot"><span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+          <figure class="capture">
+            <div class="capture-image">
+              <img src="./assets/solis-fleet-dashboard.webp?v=5" width="1440" height="1100" loading="lazy" decoding="async" alt="Solis fleet overview with controller counts, reservoir alerts, and Advanced-mode cards showing temperature, pH and TDS">
             </div>
             <figcaption>
               <div>
                 <h3>Fleet dashboard</h3>
-                <p>Check unit availability, average pH and TDS, and automation coverage.</p>
+                <p>See which units are online, spot a low reservoir, and compare readings across controllers.</p>
               </div>
-              <a class="image-link" href="./assets/solis-fleet-dashboard.webp?v=3" aria-label="Open the full-size fleet dashboard screenshot"><span aria-hidden="true">↗</span></a>
+              <a class="image-link" href="./assets/solis-fleet-dashboard.webp?v=5" aria-label="Open the full-size fleet dashboard screenshot"><span aria-hidden="true">↗</span></a>
             </figcaption>
           </figure>
           <figure class="capture">
             <div class="capture-image">
-              <img src="./assets/solis-fleet-wallboard.webp?v=3" width="1440" height="1100" loading="lazy" decoding="async" alt="Solis fleet wallboard with six unit tiles showing Advanced-mode schedules, health and controller displays">
+              <img src="./assets/solis-fleet-wallboard.webp?v=4" width="1440" height="1430" loading="lazy" decoding="async" alt="Solis fleet wallboard showing Advanced-mode readings, alerts, and schedules for six controllers">
             </div>
             <figcaption>
               <div>
                 <h3>Fleet wallboard</h3>
-                <p>Keep unit health and schedules visible on a shared screen.</p>
+                <p>See readings, alerts and schedules for six controllers on one screen.</p>
               </div>
-              <a class="image-link" href="./assets/solis-fleet-wallboard.webp?v=3" aria-label="Open the full-size fleet wallboard screenshot"><span aria-hidden="true">↗</span></a>
+              <a class="image-link" href="./assets/solis-fleet-wallboard.webp?v=4" aria-label="Open the full-size fleet wallboard screenshot"><span aria-hidden="true">↗</span></a>
             </figcaption>
           </figure>
         </div>
