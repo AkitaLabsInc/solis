@@ -153,8 +153,8 @@
             <li>Select a rack to check its sensors, commands and schedules. For a shared monitor, switch to <strong>Wallboard</strong> and use the fullscreen button.</li>
           </ol>
           <figure class="fleet-preview">
-            <a href="../assets/solis-fleet-wallboard.webp?v=20261227"><img src="../assets/solis-fleet-wallboard.webp?v=20261227" width="1440" height="900" loading="lazy" alt="Open the six-rack wallboard with the low reservoir warning on Propagation"></a>
-            <a href="../assets/solis-fleet-mobile.webp?v=20261227"><img src="../assets/solis-fleet-mobile.webp?v=20261227" width="390" height="844" loading="lazy" alt="Open the mobile dashboard showing the same six racks in a single column"></a>
+            <a href="../assets/solis-fleet-wallboard.webp?v=20261227.1"><img src="../assets/solis-fleet-wallboard.webp?v=20261227.1" width="1440" height="900" loading="lazy" alt="Open the six-rack wallboard with the low reservoir warning on Propagation"></a>
+            <a href="../assets/solis-fleet-mobile.webp?v=20261227.1"><img src="../assets/solis-fleet-mobile.webp?v=20261227.1" width="390" height="844" loading="lazy" alt="Open the mobile dashboard showing the same six racks in a single column"></a>
             <figcaption>Wallboard and phone views of the same simulated fleet. The Propagation rack reports low water and a blocked pump.</figcaption>
           </figure>
           <p><strong>Offline</strong> means one controller did not answer. <strong>Stale</strong> means the browser lost contact with the proxy. The grid clears affected readings until fresh data arrives.</p>
@@ -165,7 +165,7 @@
           <p>The <a href="../#ota-flasher">Solis OTA Flasher</a> runs on the fleet computer and connects directly to a configured controller on a trusted network. To refresh just the fleet views, update the host software and reload the browser.</p>
           <p><strong>All relays switch off during a firmware update.</strong> Plan a maintenance window, record the settings and isolate the loads. Saved automation can resume after restart.</p>
           <ol>
-            <li>Select <strong>Check fleet</strong> and choose one unit. Match the name, device ID and board to the physical controller.</li>
+            <li>Select <strong>Check fleet</strong> and choose one unit. Match the name, device ID and board to the physical controller. Older units may report the version as <strong>Unknown</strong>. Select a <strong>Blocked</strong> row to see what needs attention before updating.</li>
             <li>Choose the matching application <code>firmware.bin</code> from a trusted release. Review the update and use that controller’s password.</li>
             <li>Wait for <strong>Verified</strong>, then check the clock, readings, float switch, relay commands and schedules before moving to another controller.</li>
           </ol>
