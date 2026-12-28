@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Solis | Hydroponics Monitoring &amp; AI Automation</title>
   <meta name="description" content="Monitor your hydroponic system and automate pumps, lights and fans. Solis Adaptive AI can review sensor trends and adjust crop care as growing conditions change.">
-  <meta name="keywords" content="Solis hydroponics, AI hydroponics, adaptive grow automation, hydroponics controller, hydroponics monitoring, pH monitoring, TDS monitoring, MQTT, Home Assistant, Akita Labs Inc.">
+  <meta name="keywords" content="Solis hydroponics, AI hydroponics, adaptive grow automation, hydroponics controller, pH monitoring, TDS monitoring, MQTT, Home Assistant hydroponics, Google Assistant, Alexa, Akita Labs Inc.">
   <meta name="author" content="Akita Labs Inc.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f7f8f2">
@@ -13,7 +13,7 @@
   <link rel="sitemap" type="application/xml" href="./sitemap.xml">
   <link rel="icon" type="image/png" href="./assets/solis-favicon.png">
   <link rel="preload" href="./assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./assets/site.css?v=4">
+  <link rel="stylesheet" href="./assets/site.css?v=5">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_CA">
   <meta property="og:site_name" content="Solis by Akita Labs Inc.">
@@ -62,6 +62,7 @@
         "name": "Solis | Hydroponics Monitoring & AI Automation",
         "inLanguage": "en-CA",
         "isPartOf": {"@id": "https://akitalabsinc.github.io/solis/#website"},
+        "dateModified": "2026-12-27",
         "mainEntity": {"@id": "https://akitalabsinc.github.io/solis/#solis"}
       },
       {
@@ -73,18 +74,22 @@
         "applicationCategory": "UtilitiesApplication",
         "publisher": {"@id": "https://akitalabs.ca/#organization"},
         "screenshot": [
+          "https://akitalabsinc.github.io/solis/assets/solis-fleet-dashboard.webp",
+          "https://akitalabsinc.github.io/solis/assets/solis-fleet-wallboard.webp",
+          "https://akitalabsinc.github.io/solis/assets/solis-device-dashboard-basic.webp",
           "https://akitalabsinc.github.io/solis/assets/solis-device-dashboard.webp",
           "https://akitalabsinc.github.io/solis/assets/solis-dashboard-charts.webp",
-          "https://akitalabsinc.github.io/solis/assets/solis-fleet-dashboard.webp",
-          "https://akitalabsinc.github.io/solis/assets/solis-fleet-wallboard.webp"
+          "https://akitalabsinc.github.io/solis/assets/solis-ota-flasher.webp"
         ],
         "featureList": [
           "Hydroponic pH, TDS, temperature, humidity and fluid-level monitoring with compatible sensors",
           "4- and 8-channel relay module support, with up to five independent light zones in Basic mode on an 8-channel module",
           "Local relay schedules, alerts and low-fluid pump interlock",
           "52 adjustable crop presets with growth timers",
-          "Multi-controller dashboard and wallboard",
-          "MQTT telemetry, Home Assistant discovery and local fleet monitoring",
+          "Single-screen fleet dashboard and wallboard for 2, 4, 5, 6, 8 or 10 controllers",
+          "Desktop OTA Flasher for individual controller firmware updates over Wi-Fi",
+          "MQTT telemetry and Home Assistant discovery for reservoir alerts and grow light control",
+          "Optional Google Assistant and Amazon Alexa control through Home Assistant",
           "Optional AI crop advice and scheduled reviews using sensor trends, the selected crop and its estimated growth stage",
           "Dry-run AI recommendations or automatic application of validated changes to targets, schedules and planned crop duration"
         ],
@@ -160,7 +165,7 @@
           <article class="feature">
             <span class="feature-icon feature-icon-fleet" aria-hidden="true"></span>
             <h3>Oversee multiple units</h3>
-            <p>Compare controller availability, alerts and automation status in a fleet dashboard. Use the wallboard to put several unit displays side by side on a shared screen.</p>
+            <p>See up to ten controllers on one screen. Spot a low reservoir or a blocked pump in the fleet dashboard, then switch to the high-contrast wallboard for a shared monitor.</p>
           </article>
         </div>
       </div>
@@ -185,55 +190,79 @@
       <div class="container">
         <div class="section-intro">
           <h2 id="screenshots-title">See Solis in action.</h2>
-          <p>Explore the controller dashboard, its history charts, and the fleet views with simulated Advanced-mode readings. Open a screenshot at full size.</p>
+          <p>Six racks, one low reservoir. See how the warning appears on the <a href="./getting-started/#fleet">fleet dashboard and wallboard</a>. These screenshots use simulated readings.</p>
         </div>
         <div class="gallery-grid">
-          <figure class="capture">
+          <figure class="capture" id="fleet-dashboard">
             <div class="capture-image">
-              <img src="./assets/solis-device-dashboard.webp?v=4" width="1440" height="1100" loading="lazy" decoding="async" alt="Solis Advanced dashboard with crop progress, live pH and TDS, and temperature and humidity charts with sample statistics">
-            </div>
-            <figcaption>
-              <div>
-                <h3>Advanced dashboard</h3>
-                <p>See live readings, crop progress and equipment controls together.</p>
-              </div>
-              <a class="image-link" href="./assets/solis-device-dashboard.webp?v=4" aria-label="Open the full-size Advanced dashboard screenshot"><span aria-hidden="true">↗</span></a>
-            </figcaption>
-          </figure>
-          <figure class="capture">
-            <div class="capture-image">
-              <img src="./assets/solis-dashboard-charts.webp" width="1440" height="1260" loading="lazy" decoding="async" alt="Advanced Solis charts showing temperature, humidity, pH and TDS trends, target bands, and a reservoir and relay timeline">
-            </div>
-            <figcaption>
-              <div>
-                <h3>Sensor history and activity</h3>
-                <p>Inspect recorded samples, compare target bands and review when equipment ran.</p>
-              </div>
-              <a class="image-link" href="./assets/solis-dashboard-charts.webp" aria-label="Open the full-size sensor history and activity screenshot"><span aria-hidden="true">↗</span></a>
-            </figcaption>
-          </figure>
-          <figure class="capture">
-            <div class="capture-image">
-              <img src="./assets/solis-fleet-dashboard.webp?v=5" width="1440" height="1100" loading="lazy" decoding="async" alt="Solis fleet overview with controller counts, reservoir alerts, and Advanced-mode cards showing temperature, pH and TDS">
+              <img src="./assets/solis-fleet-dashboard.webp?v=20261227" width="1440" height="900" loading="lazy" decoding="async" alt="Six controllers in a single grid with a low reservoir and blocked pump on the Propagation rack">
             </div>
             <figcaption>
               <div>
                 <h3>Fleet dashboard</h3>
-                <p>See which units are online, spot a low reservoir, and compare readings across controllers.</p>
+                <p>Check every rack on one screen. Select a unit for its alerts, schedules and equipment details.</p>
               </div>
-              <a class="image-link" href="./assets/solis-fleet-dashboard.webp?v=5" aria-label="Open the full-size fleet dashboard screenshot"><span aria-hidden="true">↗</span></a>
+              <a class="image-link" href="./assets/solis-fleet-dashboard.webp?v=20261227" aria-label="Open the full-size Fleet dashboard screenshot"><span aria-hidden="true">↗</span></a>
             </figcaption>
           </figure>
-          <figure class="capture">
+          <figure class="capture" id="fleet-wallboard">
             <div class="capture-image">
-              <img src="./assets/solis-fleet-wallboard.webp?v=4" width="1440" height="1430" loading="lazy" decoding="async" alt="Solis fleet wallboard showing Advanced-mode readings, alerts, and schedules for six controllers">
+              <img src="./assets/solis-fleet-wallboard.webp?v=20261227" width="1440" height="900" loading="lazy" decoding="async" alt="Dark wallboard with six racks, crop progress bars, relay commands and a red low-water warning">
             </div>
             <figcaption>
               <div>
                 <h3>Fleet wallboard</h3>
-                <p>See readings, alerts and schedules for six controllers on one screen.</p>
+                <p>Read temperatures and reservoir warnings from across the room, with each rack in the same place as on the dashboard.</p>
               </div>
-              <a class="image-link" href="./assets/solis-fleet-wallboard.webp?v=4" aria-label="Open the full-size fleet wallboard screenshot"><span aria-hidden="true">↗</span></a>
+              <a class="image-link" href="./assets/solis-fleet-wallboard.webp?v=20261227" aria-label="Open the full-size Fleet wallboard screenshot"><span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+          <figure class="capture" id="device-dashboard-basic">
+            <div class="capture-image">
+              <img src="./assets/solis-device-dashboard-basic.webp?v=20261227" width="1440" height="1000" loading="lazy" decoding="async" alt="South rack showing lettuce growth, temperature, reservoir level and four of five light zones on">
+            </div>
+            <figcaption>
+              <div>
+                <h3>Basic dashboard</h3>
+                <p>Follow a growth timer, check the pump and see which light zones are on.</p>
+              </div>
+              <a class="image-link" href="./assets/solis-device-dashboard-basic.webp?v=20261227" aria-label="Open the full-size Basic dashboard screenshot"><span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+          <figure class="capture" id="device-dashboard">
+            <div class="capture-image">
+              <img src="./assets/solis-device-dashboard.webp?v=20261227" width="1440" height="1000" loading="lazy" decoding="async" alt="Sweet basil growth timer beside temperature, humidity, pH and nutrient readings">
+            </div>
+            <figcaption>
+              <div>
+                <h3>Advanced dashboard</h3>
+                <p>Compare readings from installed probes with crop targets and review equipment commands.</p>
+              </div>
+              <a class="image-link" href="./assets/solis-device-dashboard.webp?v=20261227" aria-label="Open the full-size Advanced dashboard screenshot"><span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+          <figure class="capture" id="dashboard-charts">
+            <div class="capture-image">
+              <img src="./assets/solis-dashboard-charts.webp?v=20261227" width="1440" height="1056" loading="lazy" decoding="async" alt="Temperature, humidity, pH and TDS trends above a timeline of equipment commands and reservoir level">
+            </div>
+            <figcaption>
+              <div>
+                <h3>Sensor history and activity</h3>
+                <p>Compare sensor trends with the times the controller switched the pump, lights and fan on or off.</p>
+              </div>
+              <a class="image-link" href="./assets/solis-dashboard-charts.webp?v=20261227" aria-label="Open the full-size Sensor history and activity screenshot"><span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+          <figure class="capture" id="ota-flasher">
+            <div class="capture-image">
+              <img src="./assets/solis-ota-flasher.webp?v=20261227" width="960" height="704" loading="lazy" decoding="async" alt="Desktop firmware tool showing six example controllers with South rack selected and Propagation blocked">
+            </div>
+            <figcaption>
+              <div>
+                <h3>Solis OTA Flasher</h3>
+                <p>Check each board and firmware version from the fleet computer. Update one controller at a time over Wi-Fi.</p>
+              </div>
+              <a class="image-link" href="./assets/solis-ota-flasher.webp?v=20261227" aria-label="Open the full-size Solis OTA Flasher screenshot"><span aria-hidden="true">↗</span></a>
             </figcaption>
           </figure>
         </div>
@@ -251,7 +280,8 @@
           <div><dt>Sensor inputs</dt><dd>Connect compatible temperature and humidity sensors, pH and TDS probes, and a reservoir float switch. View live readings and trends in the dashboard.</dd></div>
           <div><dt>Relay outputs and light zones</dt><dd>Use a 4- or 8-channel relay module for pumps, lights and fans. In Basic mode, an 8-channel module can control up to five light zones independently.</dd></div>
           <div><dt>Reservoir protection</dt><dd>A configured float switch can stop the pump when fluid runs low. A runtime watchdog limits continuous pump operation.</dd></div>
-          <div><dt>Connected tools</dt><dd>MQTT telemetry and Home Assistant discovery. A local Linux host can run the fleet proxy for multi-controller views.</dd></div>
+          <div><dt>Home Assistant and voice control</dt><dd>Use MQTT to monitor your reservoir and control grow lights from Home Assistant. Expose selected controls to Google Assistant or Alexa. <a href="./getting-started/#home-assistant">See the integration setup</a>.</dd></div>
+          <div><dt>Controller updates</dt><dd>Check the board and update one unit at a time with the <a href="./getting-started/#updates">Solis OTA Flasher</a> on the fleet computer.</dd></div>
           <div><dt>AI providers</dt><dd>Use a supported model on your local network, such as one served by Ollama, or connect a supported hosted provider.</dd></div>
         </dl>
       </div>

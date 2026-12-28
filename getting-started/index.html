@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Getting Started with Solis | Hydroponics Controller Setup</title>
-  <meta name="description" content="Set up a Solis hydroponics controller, apply a crop recipe, configure Adaptive AI and connect multiple units to a fleet dashboard.">
-  <meta name="keywords" content="Solis setup, hydroponics controller setup, crop recipes, grow schedules, Adaptive AI, fleet dashboard">
+  <meta name="description" content="Set up a Solis hydroponics controller, configure Adaptive AI, connect a fleet dashboard, and add Home Assistant alerts or Google Assistant and Alexa voice control.">
+  <meta name="keywords" content="Solis setup, hydroponics controller setup, crop recipes, Adaptive AI, MQTT, Home Assistant, Google Assistant, Alexa, fleet dashboard">
   <meta name="author" content="Akita Labs Inc.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f7f8f2">
@@ -13,7 +13,7 @@
   <link rel="sitemap" type="application/xml" href="../sitemap.xml">
   <link rel="icon" type="image/png" href="../assets/solis-favicon.png">
   <link rel="preload" href="../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/site.css?v=3">
+  <link rel="stylesheet" href="../assets/site.css?v=5">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_CA">
   <meta property="og:site_name" content="Solis by Akita Labs Inc.">
@@ -39,7 +39,8 @@
         "url": "https://akitalabsinc.github.io/solis/getting-started/",
         "mainEntityOfPage": "https://akitalabsinc.github.io/solis/getting-started/",
         "headline": "Getting started with Solis",
-        "description": "Set up a Solis hydroponics controller, apply a crop recipe, configure Adaptive AI and connect multiple units to a shared dashboard.",
+        "description": "Set up a Solis hydroponics controller, configure Adaptive AI, connect a fleet dashboard, and add Home Assistant alerts or Google Assistant and Alexa voice control.",
+        "dateModified": "2026-12-27",
         "inLanguage": "en-CA",
         "isPartOf": {"@id": "https://akitalabsinc.github.io/solis/#website"},
         "about": {"@id": "https://akitalabsinc.github.io/solis/#solis"},
@@ -91,7 +92,9 @@
           <li><a href="#first-unit">Configure the first unit</a></li>
           <li><a href="#crop-recipes">Use a crop recipe</a></li>
           <li><a href="#adaptive-ai">Configure Adaptive AI</a></li>
+          <li><a href="#home-assistant">Home Assistant and voice control</a></li>
           <li><a href="#fleet">Set up a fleet</a></li>
+          <li><a href="#updates">Update a controller</a></li>
           <li><a href="#questions">Common questions</a></li>
         </ul>
       </nav>
@@ -135,10 +138,37 @@
           <p>Applied changes take effect during operation. Save the current settings to keep those changes across a restart. The controller continues to enforce fluid-level protection, runtime limits and manual overrides.</p>
         </section>
 
+        <section id="home-assistant" aria-labelledby="home-assistant-title">
+          <h2 id="home-assistant-title">Connect Home Assistant</h2>
+          <p>Connect Solis and Home Assistant to the same MQTT broker. Enable discovery to add readings, reservoir warnings, and controller status. Enter the broker username and password on Solis to add equipment controls. Give each controller its own MQTT topic prefix. <a href="https://www.home-assistant.io/integrations/mqtt/">Home Assistant MQTT setup</a>.</p>
+          <p>Set up a refill notification from the Reservoir Low sensor or expose a grow light to Google Assistant or Alexa. Individual light zones and the expanded sensor list require updated Solis firmware. Choose the controls to expose in Home Assistant’s voice settings. <a href="https://www.home-assistant.io/integrations/google_assistant/">Google Home setup</a> · <a href="https://www.home-assistant.io/integrations/alexa/">Alexa setup</a>.</p>
+        </section>
+
         <section id="fleet" aria-labelledby="fleet-title">
           <h2 id="fleet-title">Set up a fleet dashboard</h2>
-          <p>Once each controller works on its own, run the Solis fleet proxy on a local Linux host. Add the controllers by their LAN addresses and select the primary unit. The fleet dashboard compares controller availability, automation and alerts, and the wallboard shows unit displays side by side.</p>
-          <p>Give each unit a name that makes its rack or location clear. Check that the dashboard identifies an unavailable demo or test unit and that each tile opens the expected controller. See the <a href="../#screenshots">fleet dashboard and wallboard screenshots</a>.</p>
+          <p>Once each controller works on its own, run the Solis fleet proxy on a supported Linux or BSD computer. Open the dashboard at the address shown by the installer.</p>
+          <ol>
+            <li>Open <strong>Fleet settings</strong> with the sliders icon. Choose a layout for 2, 4, 5, 6, 8 or 10 units.</li>
+            <li>Give each rack a name, enter its local controller address and choose the primary unit. Select <strong>Save settings</strong> and verify the same layout in another browser.</li>
+            <li>Select a rack to check its sensors, commands and schedules. For a shared monitor, switch to <strong>Wallboard</strong> and use the fullscreen button.</li>
+          </ol>
+          <figure class="fleet-preview">
+            <a href="../assets/solis-fleet-wallboard.webp?v=20261227"><img src="../assets/solis-fleet-wallboard.webp?v=20261227" width="1440" height="900" loading="lazy" alt="Open the six-rack wallboard with the low reservoir warning on Propagation"></a>
+            <a href="../assets/solis-fleet-mobile.webp?v=20261227"><img src="../assets/solis-fleet-mobile.webp?v=20261227" width="390" height="844" loading="lazy" alt="Open the mobile dashboard showing the same six racks in a single column"></a>
+            <figcaption>Wallboard and phone views of the same simulated fleet. The Propagation rack reports low water and a blocked pump.</figcaption>
+          </figure>
+          <p><strong>Offline</strong> means one controller did not answer. <strong>Stale</strong> means the browser lost contact with the proxy. The grid clears affected readings until fresh data arrives.</p>
+        </section>
+
+        <section id="updates" aria-labelledby="updates-title">
+          <h2 id="updates-title">Update one controller over Wi-Fi</h2>
+          <p>The <a href="../#ota-flasher">Solis OTA Flasher</a> runs on the fleet computer and connects directly to a configured controller on a trusted network. To refresh just the fleet views, update the host software and reload the browser.</p>
+          <p><strong>All relays switch off during a firmware update.</strong> Plan a maintenance window, record the settings and isolate the loads. Saved automation can resume after restart.</p>
+          <ol>
+            <li>Select <strong>Check fleet</strong> and choose one unit. Match the name, device ID and board to the physical controller.</li>
+            <li>Choose the matching application <code>firmware.bin</code> from a trusted release. Review the update and use that controller’s password.</li>
+            <li>Wait for <strong>Verified</strong>, then check the clock, readings, float switch, relay commands and schedules before moving to another controller.</li>
+          </ol>
         </section>
 
         <section id="questions" aria-labelledby="questions-title">
